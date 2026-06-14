@@ -14,10 +14,19 @@ Then set your ZAI Coding Plan China API key:
 export ZAI_CODING_CN_API_KEY="your-key-here"
 ```
 
+To make that permanent, add the same line to your shell config, for example `~/.zshrc`:
+
+```bash
+echo 'export ZAI_CODING_CN_API_KEY="your-key-here"' >> ~/.zshrc
+source ~/.zshrc
+```
+
+The extension does **not** save your key anywhere. It only reads `ZAI_CODING_CN_API_KEY` from your environment when pi runs. If you put the export in `~/.zshrc`, your shell is where the key is stored.
+
 Verify the model is available:
 
 ```bash
-pi --list-models | grep 'zai-coding-cn/glm-5.2'
+pi --list-models | grep 'zai-coding-cn.*glm-5.2'
 ```
 
 You can select it in pi with `/model`, or start pi directly with:
