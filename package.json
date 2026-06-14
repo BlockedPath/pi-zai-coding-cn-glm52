@@ -1,0 +1,26 @@
+{
+  "name": "pi-zai-coding-cn-glm52",
+  "version": "0.1.0",
+  "description": "Pi extension that adds GLM-5.2 to the built-in zai-coding-cn provider.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "zai",
+    "glm",
+    "glm-5.2"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BlockedPath/pi-zai-coding-cn-glm52.git"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/zai-coding-cn-glm52.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
